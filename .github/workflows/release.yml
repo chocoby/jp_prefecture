@@ -109,7 +109,7 @@ jobs:
           ruby-version: 'ruby'
 
       - name: Configure RubyGems credentials
-        uses: rubygems/configure-rubygems-credentials@v2.1.0
+        uses: rubygems/configure-rubygems-credentials@v2.2.0
 
       - name: Build gem
         run: gem build jp_prefecture.gemspec
