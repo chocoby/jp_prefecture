@@ -45,22 +45,23 @@ jobs:
           - { ruby: '2.5', gemfile: rails-5-2.gemfile }
           - { ruby: '2.7', gemfile: rails-5-2.gemfile }
           - { ruby: '2.6', gemfile: rails-6-0.gemfile }
-          - { ruby: '4.0', gemfile: rails-6-0.gemfile }
+          - { ruby: '4.1', gemfile: rails-6-0.gemfile }
           - { ruby: '2.6', gemfile: rails-6-1.gemfile }
-          - { ruby: '4.0', gemfile: rails-6-1.gemfile }
+          - { ruby: '4.1', gemfile: rails-6-1.gemfile }
           - { ruby: '2.7', gemfile: rails-7-0.gemfile }
-          - { ruby: '4.0', gemfile: rails-7-0.gemfile }
+          - { ruby: '4.1', gemfile: rails-7-0.gemfile }
           - { ruby: '2.7', gemfile: rails-7-1.gemfile }
           - { ruby: '3.0', gemfile: rails-7-1.gemfile }
-          - { ruby: '4.0', gemfile: rails-7-1.gemfile }
+          - { ruby: '4.1', gemfile: rails-7-1.gemfile }
           - { ruby: '3.1', gemfile: rails-7-2.gemfile }
-          - { ruby: '4.0', gemfile: rails-7-2.gemfile }
+          - { ruby: '4.1', gemfile: rails-7-2.gemfile }
           - { ruby: '3.2', gemfile: rails-8-0.gemfile }
-          - { ruby: '4.0', gemfile: rails-8-0.gemfile }
+          - { ruby: '4.1', gemfile: rails-8-0.gemfile }
           - { ruby: '3.2', gemfile: rails-8-1.gemfile }
           - { ruby: '3.3', gemfile: rails-8-1.gemfile }
           - { ruby: '3.4', gemfile: rails-8-1.gemfile }
           - { ruby: '4.0', gemfile: rails-8-1.gemfile }
+          - { ruby: '4.1', gemfile: rails-8-1.gemfile }
 
     env:
       CI: true
@@ -89,7 +90,7 @@ jobs:
         uses: coverallsapp/github-action@v2.3.8
         with:
           parallel: true
-          flag-name: run ${{ join(matrix.*, ' - ') }}
+          flag-name: run ${{ matrix.ruby }} - ${{ matrix.gemfile }}
           path-to-lcov: ./coverage/lcov.info
 
   finish:

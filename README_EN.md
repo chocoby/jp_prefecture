@@ -233,7 +233,7 @@ $ gem install jp_prefecture
 
 ## Supported versions
 
-- Ruby: 2.4 - 4.0
+- Ruby: 2.4 - 4.1
 - Rails: 5.0 - 8.1
 
 If you are using an older Ruby/Rails version, please use [`v0.11.0`](https://github.com/chocoby/jp_prefecture/tree/0.x).
