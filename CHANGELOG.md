@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+### Added
+
+- Ruby 4.1 をサポートに追加 ([#112](https://github.com/chocoby/jp_prefecture/pull/112), [@chocoby](https://github.com/chocoby))
+
 ### Changed
 
 - 郵便番号データ更新 PR のコミット対象を `data/zip.yml` のみに限定 ([#101](https://github.com/chocoby/jp_prefecture/pull/101), [@chocoby](https://github.com/chocoby))
