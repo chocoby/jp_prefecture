@@ -89,7 +89,7 @@ jobs:
         uses: coverallsapp/github-action@v2.3.8
         with:
           parallel: true
-          flag-name: run ${{ join(matrix.*, ' - ') }}
+          flag-name: run ${{ matrix.ruby }} - ${{ matrix.gemfile }}
           path-to-lcov: ./coverage/lcov.info
 
   finish:
